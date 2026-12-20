@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.3.15",
+    "version": "2.3.16",
     "date": "2026-12-20",
-    "url": "https://github.com/ct2gur/RadialScan-GUR-releases/releases/download/v2.3.15/RadialScan-GUR_v2.3.15_Setup.exe",
-    "sha256": "a6f979a84cfbfe7f22e5fc8125653173c9baf218b2d2ec8e6baea93061297097",
-    "size": 57558230,
-    "notes": "- Smaller, fixed-size buttons in the Hardware Interfaces card (Connect Rotor / Connect IMU,\n  Scan, Cal IMU, Apply Zero, Test Move): they no longer stretch with the window.\n- GURTECH logo in the top bar, as in PosAzEl-GUR.\n- First version delivered through the in-app updater (Check for Updates, added in 2.3.14)."
+    "url": "https://github.com/ct2gur/RadialScan-GUR-releases/releases/download/v2.3.16/RadialScan-GUR_v2.3.16_Setup.exe",
+    "sha256": "de86113cb1a17ad2c7d63b1912b1176b68de89b881d875b1a9836a654410eaf5",
+    "size": 57561925,
+    "notes": "- PosAzEl-Proxy-GUR 1.19: the CSV importer no longer replaces a good model with a bad scan\n  without asking.\n  - Weak fit (R² below 0.85 or tilt θ below 0.010°): shows the current and the new model and asks\n    before replacing.\n  - Scan whose tilt-sensor zero was NOT VERIFIED: asks before importing (the elevation offset may\n    be wrong).\n- No changes in RadialScan itself."
   }
 }
