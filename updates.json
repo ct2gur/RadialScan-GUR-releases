@@ -1,4 +1,11 @@
 {
   "schema": 1,
-  "app": null
+  "app": {
+    "version": "2.3.15",
+    "date": "2026-12-20",
+    "url": "https://github.com/ct2gur/RadialScan-GUR-releases/releases/download/v2.3.15/RadialScan-GUR_v2.3.15_Setup.exe",
+    "sha256": "a6f979a84cfbfe7f22e5fc8125653173c9baf218b2d2ec8e6baea93061297097",
+    "size": 57558230,
+    "notes": "- Smaller, fixed-size buttons in the Hardware Interfaces card (Connect Rotor / Connect IMU,\n  Scan, Cal IMU, Apply Zero, Test Move): they no longer stretch with the window.\n- GURTECH logo in the top bar, as in PosAzEl-GUR.\n- First version delivered through the in-app updater (Check for Updates, added in 2.3.14)."
+  }
 }
