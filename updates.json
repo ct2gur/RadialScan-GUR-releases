@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.3.16",
-    "date": "2026-12-20",
-    "url": "https://github.com/ct2gur/RadialScan-GUR-releases/releases/download/v2.3.16/RadialScan-GUR_v2.3.16_Setup.exe",
-    "sha256": "de86113cb1a17ad2c7d63b1912b1176b68de89b881d875b1a9836a654410eaf5",
-    "size": 57561925,
-    "notes": "- PosAzEl-Proxy-GUR 1.19: the CSV importer no longer replaces a good model with a bad scan\n  without asking.\n  - Weak fit (R² below 0.85 or tilt θ below 0.010°): shows the current and the new model and asks\n    before replacing.\n  - Scan whose tilt-sensor zero was NOT VERIFIED: asks before importing (the elevation offset may\n    be wrong).\n- No changes in RadialScan itself."
+    "version": "2.3.17",
+    "date": "2026-12-30",
+    "url": "https://github.com/ct2gur/RadialScan-GUR-releases/releases/download/v2.3.17/RadialScan-GUR_v2.3.17_Setup.exe",
+    "sha256": "ff3d1c94496513ef7e4d94b1bb080cb9ff13bca8b9a04fc537610cc6217af076",
+    "size": 57582629,
+    "notes": "- STOP is now confirmed by the controller. If the link is down the app reconnects to stop the antenna, and warns you if it could not.\n- Disconnecting, closing the window, losing the link or an error during a move stops the antenna first.\n- A sweep only starts after the controller sends its AZ and EL.\n- A tilt sensor that stops answering no longer looks like a perfect reading: the app waits, retries, then ends the sweep.\n- Repairing an HWT905 left in continuous output mode is much more reliable: it retries for up to 20 seconds.\n- An interrupted sweep keeps the points already measured, in a CSV marked INCOMPLETE.\n- Test Move is refused during a sweep, can be stopped, and moves backwards near 360 degrees.\n- New sweep defaults for new installations: 15 degree step, 15 s settling, 20 s sampling, 0.05 degree rotor tolerance.\n- Sensor temperature column in the CSV.\n- Slow sensor drift is removed from two-way sweeps, and the proxy now gives the same tilt as RadialScan.\n- No more false rotor fault at 0/360 degrees through the proxy.\n- PosAzEl-Proxy-GUR 1.20: a second program is refused instead of queued, so old commands never run later.\n- New installations of the proxy start with no tilt model and with compensation off. Existing settings are kept."
   }
 }
