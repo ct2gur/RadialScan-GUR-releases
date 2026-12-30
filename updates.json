@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.3.18",
+    "version": "2.3.19",
     "date": "2026-12-30",
-    "url": "https://github.com/ct2gur/RadialScan-GUR-releases/releases/download/v2.3.18/RadialScan-GUR_v2.3.18_Setup.exe",
-    "sha256": "7ed3c6f453eee46b3189ce0681379c816d95c41a3721c28808217e2e8ff3f441",
-    "size": 57579656,
-    "notes": "- The window no longer shakes when the app opens: it appears once, already at its final size and position. Same in PosAzEl-Proxy-GUR 1.21.\n- The interface now adapts to the screen, as in PosAzEl-GUR: same proportion on every screen, in 5 percent steps.\n- To set your own size, change \"ui_scale\" from \"auto\" to a number (1.1 = 110 percent) in radialscan_config.json or proxy_config.json, with the app closed."
+    "url": "https://github.com/ct2gur/RadialScan-GUR-releases/releases/download/v2.3.19/RadialScan-GUR_v2.3.19_Setup.exe",
+    "sha256": "596e1bddc8171de4d0df19a7b15252f118ee3cf802be6e4d18d0adfbf4ed3672",
+    "size": 57582918,
+    "notes": "- The estimated sweep duration is now realistic: it depends on the step size and includes the calibration at the start. Before, a 15 degree sweep that takes about 65 minutes was shown as 26 minutes.\n- The app learns how fast your antenna moves: after each sweep the next estimate uses the measured times.\n- The remaining time shown during a sweep is no longer too long after the first point."
   }
 }
